@@ -1,0 +1,16 @@
+﻿@page
+@model IndexModel
+
+<h2>Corrector de textos académicos</h2>
+
+<form method="post">
+    <textarea name="Texto" rows="8" cols="80" placeholder="Escribe tu texto aquí..."></textarea>
+    <br /><br />
+    <button type="submit">Corregir texto</button>
+</form>
+
+@if (Model.Resultado != null)
+{
+    <h3>Resultado:</h3>
+    <pre>@Model.Resultado</pre>
+}
